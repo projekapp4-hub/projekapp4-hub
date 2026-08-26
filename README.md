@@ -31,7 +31,7 @@ Mengubah logika kompleks menjadi antarmuka web yang intuitif, responsif, dan ber
 ---
 
 <p align="center">
-  <img src="URL_GIF_DISINI" alt="Profile GIF / Banner" width="100%" />
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3V3cWQzZmY2bGptYzIxY2tyNGN6cng2YzF5cGk1bGc2anU4MnB5cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RMwgs5kZqkRyhF24KK/giphy.gif" alt="Profile GIF / Banner" width="100%" />
 </p>
 
 ---

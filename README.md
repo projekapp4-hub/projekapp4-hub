@@ -30,53 +30,9 @@ Mengubah logika kompleks menjadi antarmuka web yang intuitif, responsif, dan ber
 
 ---
 
-### 🕹️ Mini Game: Connect Four
-
-Tantang bot! Klik kolom (1-7) di bawah untuk mulai menjatuhkan koin:
-
 <p align="center">
-  <a href="https://github.com/projekapp4-hub/projekapp4-hub/issues/new?title=c4%7Cdrop%7C1&body=Klik+Submit+issue+untuk+melakukan+langkah.">
-    <img src="https://img.shields.io/badge/KOLOM-1-red?style=for-the-badge" alt="Drop 1" />
-  </a>
-  <a href="https://github.com/projekapp4-hub/projekapp4-hub/issues/new?title=c4%7Cdrop%7C2&body=Klik+Submit+issue+untuk+melakukan+langkah.">
-    <img src="https://img.shields.io/badge/KOLOM-2-red?style=for-the-badge" alt="Drop 2" />
-  </a>
-  <a href="https://github.com/projekapp4-hub/projekapp4-hub/issues/new?title=c4%7Cdrop%7C3&body=Klik+Submit+issue+untuk+melakukan+langkah.">
-    <img src="https://img.shields.io/badge/KOLOM-3-red?style=for-the-badge" alt="Drop 3" />
-  </a>
-  <a href="https://github.com/projekapp4-hub/projekapp4-hub/issues/new?title=c4%7Cdrop%7C4&body=Klik+Submit+issue+untuk+melakukan+langkah.">
-    <img src="https://img.shields.io/badge/KOLOM-4-red?style=for-the-badge" alt="Drop 4" />
-  </a>
-  <a href="https://github.com/projekapp4-hub/projekapp4-hub/issues/new?title=c4%7Cdrop%7C5&body=Klik+Submit+issue+untuk+melakukan+langkah.">
-    <img src="https://img.shields.io/badge/KOLOM-5-red?style=for-the-badge" alt="Drop 5" />
-  </a>
-  <a href="https://github.com/projekapp4-hub/projekapp4-hub/issues/new?title=c4%7Cdrop%7C6&body=Klik+Submit+issue+untuk+melakukan+langkah.">
-    <img src="https://img.shields.io/badge/KOLOM-6-red?style=for-the-badge" alt="Drop 6" />
-  </a>
-  <a href="https://github.com/projekapp4-hub/projekapp4-hub/issues/new?title=c4%7Cdrop%7C7&body=Klik+Submit+issue+untuk+melakukan+langkah.">
-    <img src="https://img.shields.io/badge/KOLOM-7-red?style=for-the-badge" alt="Drop 7" />
-  </a>
+  <img src="URL_GIF_DISINI" alt="Profile GIF / Banner" width="100%" />
 </p>
-
-<!-- c4-board-start -->
-```text
-  1   2   3   4   5   6   7  
-┌───┬───┬───┬───┬───┬───┬───┐
-│ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │
-├───┼───┼───┼───┼───┼───┼───┤
-│ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │
-├───┼───┼───┼───┼───┼───┼───┤
-│ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │
-├───┼───┼───┼───┼───┼───┼───┤
-│ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │
-├───┼───┼───┼───┼───┼───┼───┤
-│ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │
-├───┼───┼───┼───┼───┼───┼───┤
-│ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │ ⚪ │
-└───┴───┴───┴───┴───┴───┴───┘
-Giliran: Kamu (🔴) | Bot (🟡)
-```
-<!-- c4-board-end -->
 
 ---
 
